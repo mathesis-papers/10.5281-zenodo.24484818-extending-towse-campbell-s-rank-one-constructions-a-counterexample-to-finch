@@ -22,9 +22,9 @@
   "sha256": {
     "CHANGELOG.md": "53c3870182cfc4f4febdb8dc0fd15b4038dbeaec25aab1907c838b3f873aa539",
     "CITATION.cff": "8712a57d67426a6807dacb941d0d4edd1a693208f62c15c3f7c4cc7ac33337f2",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "ee754df9b90a1528b5a5da26e40d8b75a4e62c44626989a72da9ce712fbf7f94",
+    "README.md": "8fc974d5784be81ff2e2e7c225cdbf02c59c4924a592da93dbcbbfe1970ad21b",
     "formalization/nodes.json": "5708aab95ded5fbc6f86faccebe1e7739e93a13d5ad0defe605b0653dfcb5792",
     "manuscript/finch-unimodular-zerofree-six-v3/README.md": "c43c54f4864b00ea360f2d829f520be8cbc5e0d9cac5a10517423389c85f78a4",
     "manuscript/finch-unimodular-zerofree-six-v3/SHA256SUMS": "4d27a6892f3255c5c58e34ad15dbe22361702fd170608c1c109d1185818e5f9f",
@@ -38,5 +38,5 @@
     "paper.pdf": "50418eb19da13dd26a2c79d5a21f51f120538ca56b68933b03cacfcd7cd3dd9b",
     "source.archive": "8bd66a0e051ca09a8584850f23f5bc3d222d26c6bf11b923e8099091438a8408"
   },
-  "snapshot_identity": "df579f7c4920c8f93a0dee19daa179f57019eccd2246f6a6cab1f927166b9aa9"
+  "snapshot_identity": "eb0fca75fd8831cee8b26e1393bcf0cfae58c350e332e0b0e429920a3f83aae9"
 }
